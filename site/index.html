@@ -20,22 +20,94 @@
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": "Organization",
+        "@type": "WebSite",
+        "@id": "https://www.alyststudio.com/#website",
+        "url": "https://www.alyststudio.com/",
+        "name": "Alyst Studio",
+        "inLanguage": "en",
+        "publisher": {
+          "@id": "https://www.alyststudio.com/#organization"
+        }
+      },
+      {
+        "@type": [
+          "Organization",
+          "ProfessionalService"
+        ],
         "@id": "https://www.alyststudio.com/#organization",
         "name": "Alyst Studio",
+        "description": "Kuala Lumpur-based AI and operations studio founded by Siaw Hui. Alyst Studio helps founders, SME owners and small teams in Malaysia through AI automation projects, applied AI training, founder advisory and go-to-market support, and data analytics.",
+        "slogan": "Practical systems for better work.",
         "url": "https://www.alyststudio.com/",
         "logo": "https://www.alyststudio.com/assets/alyst-studio-logo.png",
+        "image": "https://www.alyststudio.com/assets/alyst-studio-logo.png",
         "email": "siawhui@alyststudio.com",
         "telephone": "+601165264887",
-        "founder": { "@id": "https://www.alyststudio.com/#siaw-hui" },
-        "areaServed": { "@type": "Country", "name": "Malaysia" },
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Kuala Lumpur",
+          "addressCountry": "MY"
+        },
+        "founder": {
+          "@id": "https://www.alyststudio.com/#siaw-hui"
+        },
+        "areaServed": {
+          "@type": "Country",
+          "name": "Malaysia"
+        },
+        "knowsAbout": [
+          "AI automation",
+          "Workflow automation",
+          "n8n",
+          "ChatGPT",
+          "Claude",
+          "Applied AI training",
+          "HRD Corp training",
+          "Founder advisory",
+          "Go-to-market strategy",
+          "Data analytics",
+          "Customer retention analysis",
+          "Dashboards"
+        ],
+        "sameAs": [
+          "https://www.linkedin.com/in/siawhui"
+        ],
         "hasOfferCatalog": {
           "@type": "OfferCatalog",
           "name": "Alyst Studio services",
           "itemListElement": [
-            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Applied AI training", "url": "https://www.alyststudio.com/training.html" } },
-            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Founder advisory and go-to-market support", "url": "https://www.alyststudio.com/advisory.html" } },
-            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "AI automation and data projects", "url": "https://www.alyststudio.com/projects.html" } }
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "AI automation projects",
+                "url": "https://www.alyststudio.com/projects.html"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Applied AI training",
+                "url": "https://www.alyststudio.com/training.html"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Founder advisory and go-to-market support",
+                "url": "https://www.alyststudio.com/advisory.html"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Data analytics and deep-dive analysis",
+                "url": "https://www.alyststudio.com/projects.html"
+              }
+            }
           ]
         }
       },
@@ -43,9 +115,79 @@
         "@type": "Person",
         "@id": "https://www.alyststudio.com/#siaw-hui",
         "name": "Siaw Hui",
+        "alternateName": "Shia Siaw Hui",
         "jobTitle": "Founder",
-        "worksFor": { "@id": "https://www.alyststudio.com/#organization" },
-        "sameAs": ["https://www.linkedin.com/in/siawhui"]
+        "worksFor": {
+          "@id": "https://www.alyststudio.com/#organization"
+        },
+        "hasCredential": {
+          "@type": "EducationalOccupationalCredential",
+          "name": "HRD Corp certified Train-the-Trainer and HRD Corp accredited trainer"
+        },
+        "knowsAbout": [
+          "AI automation",
+          "Applied AI training",
+          "Business strategy",
+          "Data analytics"
+        ],
+        "sameAs": [
+          "https://www.linkedin.com/in/siawhui"
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://www.alyststudio.com/#faq",
+        "url": "https://www.alyststudio.com/",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What does Alyst Studio do?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Alyst Studio is a Kuala Lumpur-based AI and operations studio. It helps founders, SME owners and small teams reduce repetitive work and make clearer decisions through four services: AI automation projects, applied AI training, founder advisory and go-to-market support, and data analytics."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Who does Alyst Studio work with?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Founders, SME owners, solopreneurs and small teams in Malaysia who know something is taking more effort than it should, whether that is a repetitive task, an unclear decision or a team that needs practical confidence with AI."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Will AI replace my team?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "That is not the aim. Alyst Studio treats AI as a capable assistant, not a replacement: it takes on repetitive steps such as copying, checking and drafting, while people keep the judgement, the relationships and the final review."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is Alyst Studio’s AI training HRD Corp claimable?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Training is led by Siaw Hui, an HRD Corp accredited trainer and HRD Corp certified Train-the-Trainer. HRD Corp-accredited and non-HRD Corp formats can both be discussed, depending on the learning objectives, audience and administrative requirements. See the training page for formats."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which AI tools does Alyst Studio use?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The problem comes first and the tool second. Work is usually built around tools a team already knows, such as ChatGPT or Claude, Google Workspace, spreadsheets and n8n, so the result stays easy to own and maintain."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do we get started?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Book a 30-minute call or send a message describing the task, bottleneck or idea. A polished brief is not needed. If Alyst Studio can help, the next step is a focused recommendation on whether automation, training, advisory or analysis fits best."
+            }
+          }
+        ]
       }
     ]
   }
@@ -202,6 +344,22 @@
         <h2>Close to the thinking. Close to the work.</h2>
         <p>Alyst Studio is led by Siaw Hui. The work sits between business thinking and practical making: understanding the operation, asking better questions and shaping a useful next step.</p>
         <div class="studio-principles"><p><strong>Problem before platform</strong><br>Use technology where it helps, not by default.</p><p><strong>People are part of the system</strong><br>Adoption and confidence matter.</p><p><strong>Low maintenance wins</strong><br>A useful system should not create a new burden.</p></div>
+      </div>
+    </section>
+
+    <section class="section home-faq" id="faq">
+      <div class="section-heading reveal">
+        <p class="eyebrow line-label">Common questions</p>
+        <h2>What people usually ask first.</h2>
+        <p>Short answers about how Alyst Studio works. A 30-minute call is the easiest way to check whether your situation fits.</p>
+      </div>
+      <div class="faq-list reveal">
+        <details><summary>What does Alyst Studio do?</summary><p>Alyst Studio is a Kuala Lumpur-based AI and operations studio. It helps founders, SME owners and small teams reduce repetitive work and make clearer decisions through four services: AI automation projects, applied AI training, founder advisory and go-to-market support, and data analytics.</p></details>
+        <details><summary>Who does Alyst Studio work with?</summary><p>Founders, SME owners, solopreneurs and small teams in Malaysia who know something is taking more effort than it should, whether that is a repetitive task, an unclear decision or a team that needs practical confidence with AI.</p></details>
+        <details><summary>Will AI replace my team?</summary><p>That is not the aim. Alyst Studio treats AI as a capable assistant, not a replacement: it takes on repetitive steps such as copying, checking and drafting, while people keep the judgement, the relationships and the final review.</p></details>
+        <details><summary>Is Alyst Studio’s AI training HRD Corp claimable?</summary><p>Training is led by Siaw Hui, an HRD Corp accredited trainer and HRD Corp certified Train-the-Trainer. HRD Corp-accredited and non-HRD Corp formats can both be discussed, depending on the learning objectives, audience and administrative requirements. See the <a href="training.html">training page</a> for formats.</p></details>
+        <details><summary>Which AI tools does Alyst Studio use?</summary><p>The problem comes first and the tool second. Work is usually built around tools a team already knows, such as ChatGPT or Claude, Google Workspace, spreadsheets and n8n, so the result stays easy to own and maintain.</p></details>
+        <details><summary>How do we get started?</summary><p>Book a 30-minute call or send a message describing the task, bottleneck or idea. A polished brief is not needed. If Alyst Studio can help, the next step is a focused recommendation on whether automation, training, advisory or analysis fits best.</p></details>
       </div>
     </section>
 
