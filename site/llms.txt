@@ -1,0 +1,26 @@
+# Alyst Studio
+
+> Alyst Studio is a Kuala Lumpur-based AI and operations studio founded by Siaw Hui (Shia Siaw Hui). It helps founders, SME owners, solopreneurs and small teams in Malaysia reduce repetitive work and make clearer decisions through AI automation projects, applied AI training, founder advisory and go-to-market support, and data analytics.
+
+Alyst Studio treats AI as a capable assistant, not a replacement for people: automation takes on repetitive steps such as copying, checking and drafting, while the team keeps judgement and final review. Work starts from the problem, not the tool, and is built around tools a team already uses (for example ChatGPT or Claude, Google Workspace, spreadsheets and n8n), with documentation and a clear handover.
+
+Key facts:
+- Location: Kuala Lumpur, Malaysia; serves clients across Malaysia
+- Founder: Siaw Hui, HRD Corp accredited trainer and HRD Corp certified Train-the-Trainer
+- Training formats: 4-hour introductory session, one-day workshop, two-day programme, or customised internal session; roughly 30% concepts and 70% guided application; HRD Corp-accredited and non-HRD Corp formats can be discussed
+- Contact: siawhui@alyststudio.com · WhatsApp +60 11-6526 4887 · https://calendly.com/siawhui-alyststudio/30min
+
+## Services
+
+- [Applied AI training](https://www.alyststudio.com/training.html): Hands-on AI training for non-technical teams in Malaysia, covering AI as a workplace assistant, role-specific AI assistants, AI-supported research and writing, applied AI for marketing, HR or operations, and custom automation with n8n.
+- [Founder advisory and go-to-market](https://www.alyststudio.com/advisory.html): A thinking partner for SME founders on launches, customer feedback and sales analysis, team structure, SOPs, KPIs, and fractional growth lead and execution support.
+- [AI automation and data projects](https://www.alyststudio.com/projects.html): Focused automations, AI assistants, dashboards and data analysis (customer behaviour, retention, campaign and spend) designed around existing workflows, with human review built in. Custom websites and applications are delivered with trusted full-stack developer partners.
+
+## About
+
+- [Home](https://www.alyststudio.com/): Overview of the studio, its first-principles approach, selected work and common questions
+- [Founder on LinkedIn](https://www.linkedin.com/in/siawhui): Siaw Hui's profile and writing on practical AI
+
+## Optional
+
+- [Privacy policy](https://www.alyststudio.com/privacy.html)
